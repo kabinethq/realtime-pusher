@@ -1,0 +1,45 @@
+{
+  "name": "@kabinet/realtime-pusher",
+  "version": "0.1.0",
+  "description": "The Pusher-protocol realtime transport (Reverb, Soketi, Pusher) for the kabinet client.",
+  "license": "MIT",
+  "homepage": "https://kabinethq.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kabinethq/realtime-pusher.git"
+  },
+  "keywords": [
+    "admin",
+    "kabinet",
+    "realtime",
+    "pusher"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "build": "tsc --noEmit && vite build",
+    "prepack": "pnpm build"
+  },
+  "peerDependencies": {
+    "@kabinet/api": "^0.2.18"
+  },
+  "dependencies": {
+    "pusher-js": "8.6.0"
+  },
+  "devDependencies": {
+    "@kabinet/api": "^0.2.18",
+    "typescript": "6.0.3",
+    "vite": "8.4.1"
+  },
+  "files": [
+    "src",
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
